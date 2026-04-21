@@ -897,11 +897,11 @@ Sincerely,
 
       <footer className="footer">
         <a
-          href="https://instagram.com/berkindev"
+          href="https://github.com/adhi-debug"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Coded by @berkindev
+          Coded by @adhi-debug
         </a>
       </footer>
     </div>
